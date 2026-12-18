@@ -26,21 +26,6 @@ document.addEventListener("DOMContentLoaded", () => {
     },
 
     {
-      name: "University of Tokyo Research Internship Program (UTRIP 2027)",
-      university: "The University of Tokyo",
-      country: "Japan",
-      location: "Tokyo",
-      reg_start: "2026-11-12",
-      reg_end: "2026-12-25T17:00:00+09:00",
-      deadline_label: "2026-12-25, 5:00 p.m. JST (1:30 p.m. IST)",
-      prog_start: "2027-06-23",
-      prog_end: "2027-08-03",
-      reco: 1,
-      details: "Six weeks of full-time research. Applicants in natural science or a related field must have completed a full year of undergraduate study and return to a bachelor’s program (or bachelor’s-equivalent year of an integrated program) outside Japan afterward. One professor recommendation is due at the same time. No program or accommodation fees.",
-      link: "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/index.html"
-    },
-
-    {
       name: "International Summer Lab Project",
       university: "Peking University",
       country: "China",
@@ -252,6 +237,21 @@ document.addEventListener("DOMContentLoaded", () => {
   // ============================================================
 
   const projects2 = [
+    {
+      name: "University of Tokyo Research Internship Program (UTRIP 2027)",
+      university: "The University of Tokyo",
+      country: "Japan",
+      location: "Tokyo",
+      reg_start: "2026-11-12",
+      reg_end: "2026-12-25T17:00:00+09:00",
+      deadline_label: "2026-12-25, 5:00 p.m. JST (1:30 p.m. IST)",
+      prog_start: "2027-06-23",
+      prog_end: "2027-08-03",
+      reco: 1,
+      details: "Six weeks of full-time research. Applicants in natural science or a related field must have completed a full year of undergraduate study and return to a bachelor’s program (or bachelor’s-equivalent year of an integrated program) outside Japan afterward. One professor recommendation is due at the same time. No program or accommodation fees.",
+      link: "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/index.html"
+    },
+
     {
   name: "ICTS - S. N. Bhatt Memorial Excellence Fellowship Program",
   university: "International Centre for Theoretical Sciences (ICTS-TIFR)",
