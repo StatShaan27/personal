@@ -78,15 +78,19 @@ document.addEventListener("DOMContentLoaded", () => {
     },
 
     {
-      name: "TIGP Summer Internship (Academia Sinica)",
+      name: "Taiwan International Internship Program (TIIP 2027)",
       university: "Academia Sinica",
       country: "Taiwan",
-      reg_start: "2026-12-15",
-      reg_end: "2027-01-15",
+      location: "Taipei",
+      reg_start: "2026-12-28T00:00:00+08:00",
+      opening_label: "2026-12-28, midnight Taiwan time (2026-12-27, 9:30 p.m. IST)",
+      reg_end: "2027-01-15T23:59:00+08:00",
+      deadline_label: "2027-01-15, 11:59 p.m. Taiwan time (9:29 p.m. IST)",
       prog_start: "2027-05-01",
-      prog_end: "2027-08-31",
+      program_label: "Two months onsite · 1 May–30 Jun, 1 Jun–31 Jul, or 1 Jul–31 Aug 2027",
       reco: 2,
-      link: "https://tigp.sinica.edu.tw/"
+      details: "Open to non-Taiwanese undergraduates in the final one or two years whose degrees will be conferred in 2027 or 2028, as well as eligible master’s students and degree holders. NT$30,000 per month before tax, partial economy airfare reimbursement up to NT$15,000, and paid housing available. Select one host mentor and submit a CV, statement of purpose, and official transcript. Two referees submit directly. A passport number is required. No application fee.",
+      link: "https://tigpsip.apps.sinica.edu.tw/index.php"
     },
 
     {
@@ -430,7 +434,7 @@ if (opportunityLevel === "2") {
 
         <td>${p.location ? `${p.location}, ` : ""}${p.country}</td>
 
-        <td>${p.reg_start ?? "TBA"}</td>
+        <td>${p.opening_label ?? p.reg_start ?? "TBA"}</td>
 
         <td>${p.deadline_label ?? p.reg_end}</td>
 
