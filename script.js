@@ -54,18 +54,6 @@ document.addEventListener("DOMContentLoaded", () => {
     },
 
     {
-      name: "NUS Amgen Scholars Program",
-      university: "National University of Singapore",
-      country: "Singapore",
-      reg_start: "2026-11-01",
-      reg_end: "2027-02-01",
-      prog_start: "2027-06-02",
-      prog_end: "2027-08-06",
-      reco: 2,
-      link: "https://www.dbs.nus.edu.sg/outreach/amgen-scholars-program/"
-    },
-
-    {
       name: "Rockefeller SURF (Summer Undergraduate Research Fellowship)",
       university: "Rockefeller University",
       country: "United States",
@@ -218,6 +206,21 @@ document.addEventListener("DOMContentLoaded", () => {
   // ============================================================
 
   const projects2 = [
+    {
+      name: "NUS Amgen Scholars Program",
+      university: "National University of Singapore",
+      country: "Singapore",
+      reg_start: "2026-11-01",
+      reg_end: "2027-02-01T18:00:00+08:00",
+      deadline_label: "2027-02-01, 6:00 p.m. SGT (3:30 p.m. IST)",
+      prog_start: "2027-05-31",
+      prog_end: "2027-08-05",
+      program_label: "31 May–30 July in Singapore · 3–5 August symposium in Kyoto",
+      reco: 2,
+      details: "Full-time biomedical or biotechnology research for eligible undergraduates at Asian universities. Scholars must return to undergraduate studies for at least one semester or quarter after the programme. Full attendance, including the Kyoto symposium, is required.",
+      link: "https://www.dbs.nus.edu.sg/outreach/amgen-scholars-program/"
+    },
+
     {
       name: "CPRIT CURE Summer Undergraduate Research Program",
       university: "UT MD Anderson Cancer Center",
