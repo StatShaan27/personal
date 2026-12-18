@@ -12,6 +12,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const projects3 = [
     {
+      name: "Aalto AScI International Summer Research Programme (2027)",
+      university: "Aalto University",
+      country: "Finland",
+      location: "Espoo",
+      reg_start: "2027-01-07",
+      reg_end: "2027-01-31T23:59:00+02:00",
+      deadline_label: "2027-01-31, 11:59 p.m. Finland time (2027-02-01, 3:29 a.m. IST)",
+      program_label: "June–August 2027 · 12 weeks onsite · dates agreed with the host group",
+      reco: 1,
+      details: "Paid full-time research in Otaniemi. Open to bachelor’s and master’s students worldwide, with some projects open to PhD students. Salary starts at €2,000 per month, with a €400 travel bonus from within Europe or €800 from outside Europe. Rank up to three projects in one application. The host group may consider May–July availability.",
+      link: "https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme"
+    },
+
+    {
       name: "University of Tokyo Research Internship Program (UTRIP 2027)",
       university: "The University of Tokyo",
       country: "Japan",
