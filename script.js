@@ -54,18 +54,6 @@ document.addEventListener("DOMContentLoaded", () => {
     },
 
     {
-      name: "IMPRS-BAC PhD Program",
-      university: "Max Planck Institute for Molecular Genetics",
-      country: "Germany",
-      reg_start: "2026-10-01",
-      reg_end: "2027-01-07",
-      prog_start: "2027-04-01",
-      prog_end: "2030-11-01",
-      reco: 2,
-      link: "https://www.imprs-bac.mpg.de/"
-    },
-
-    {
       name: "NUS Amgen Scholars Program",
       university: "National University of Singapore",
       country: "Singapore",
@@ -195,17 +183,6 @@ document.addEventListener("DOMContentLoaded", () => {
       reco: 2,
       link: "https://sph.umich.edu/bdsi/"
     },
-    {
-      name: "CPRIT CURE Summer Undergraduate Research Program",
-      university: "Cancer Prevention and Research Institute of Texas (CPRIT)",
-      country: "United States",
-      reg_start: "2026-11-16",
-      reg_end: "2027-01-13",
-      prog_start: "TBA",
-      prog_end: "TBA",
-      reco: 1,
-      link: "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/cprit-cure.html"
-    },
         {
       name: "Florida Summer Institute in Biostatistics and Data Science (SIBDS)",
       university: "Florida Atlantic University",
@@ -237,6 +214,21 @@ document.addEventListener("DOMContentLoaded", () => {
   // ============================================================
 
   const projects2 = [
+    {
+      name: "CPRIT CURE Summer Undergraduate Research Program",
+      university: "UT MD Anderson Cancer Center",
+      country: "United States",
+      location: "Houston",
+      reg_start: "2026-11-16",
+      reg_end: "2027-01-13T23:59:00-06:00",
+      deadline_label: "2027-01-13, 11:59 p.m. CST (2027-01-14, 11:29 a.m. IST)",
+      prog_start: "2027-06-07",
+      prog_end: "2027-08-13",
+      reco: 2,
+      details: "Ten weeks of paid, full-time, on-site cancer research. For undergraduates in good academic standing who have completed their first, second, or third year by June 2027, including eligible fifth-year seniors returning in fall 2027. Students completing a three-year degree before the program should confirm eligibility with MD Anderson. International participants need valid J-1, F-1, or H-1B status throughout the program. MD Anderson does not sponsor visas. Up to US$7,600 before deductions. Housing and travel are paid from the stipend.",
+      link: "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/cprit-cure.html"
+    },
+
     {
       name: "University of Tokyo Research Internship Program (UTRIP 2027)",
       university: "The University of Tokyo",
