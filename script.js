@@ -207,6 +207,22 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const projects2 = [
     {
+      name: "Vienna BioCenter Summer School (Open Program 2027)",
+      university: "Vienna BioCenter",
+      country: "Austria",
+      location: "Vienna",
+      reg_start: "2026-11-17",
+      reg_end: "2027-01-11T23:00:00+01:00",
+      deadline_label: "11 Jan 2027, 11 p.m. CET (12 Jan, 3:30 a.m. IST)",
+      prog_start: "2027-07-01",
+      prog_end: "2027-08-31",
+      program_label: "1 Jul–31 Aug 2027 · full attendance required",
+      reco: "Not listed",
+      details: "Conditional fit after year 2: at least two full years completed by 30 June and still enrolled when the program starts. Computational applicants need work connected to molecular or cellular biology and at least three months of relevant research experience before applying. A statistics degree with a single-cell genomics project may qualify; confirm subject fit if uncertain. The Open Program has no country restriction. Your expected May 2027 graduation makes you ineligible unless still enrolled in a further degree by 1 July. Funding includes accommodation, about €820 net/month, travel reimbursement, visa costs, transport and medical insurance. Submit both application parts. Talents for Future does not list India among eligible countries.",
+      link: "https://training.vbc.ac.at/how-to-apply/"
+    },
+
+    {
       name: "NUS Amgen Scholars Program",
       university: "National University of Singapore",
       country: "Singapore",
