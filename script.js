@@ -12,6 +12,19 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const projects3 = [
     {
+      name: "Salzburg Global Program / Development Internship (2027 call)",
+      university: "Salzburg Global",
+      country: "Austria",
+      location: "Salzburg",
+      reg_end: null,
+      deadline_label: "2027 call closed",
+      program_label: "Up to 90 days",
+      reco: "TBA",
+      details: "Undergraduates may apply for the Program or Development Internship if they demonstrate interest in Salzburg Global’s program areas. The 2027 call is closed. The site says the 2028 call will open in fall 2027; check eligibility then. This is an international policy/programming placement, with limited direct statistical research.",
+      link: "https://www.salzburgglobal.org/about-us/our-opportunities/our-internships"
+    },
+
+    {
       "name": "Fields Undergraduate Summer Research Program (FUSRP 2027)",
       "university": "Fields Institute",
       "country": "Canada",
@@ -106,7 +119,7 @@ document.addEventListener("DOMContentLoaded", () => {
       "reg_end": "2026-12-17",
       "deadline_label": "17 Dec 2026 · registration closed",
       "prog_start": "2026-12-21",
-      "prog_end": "2027-03-31",
+      "prog_end": "2027-04-21",
       "program_label": "Online rounds · European teams only for in-person final",
       "reco": 0,
       "details": "Competition for two enrolled higher-education students, both over 18. Non-European teams can enter the first two rounds only. The 2027 registration and first round are closed; check the next edition if not already registered.",
