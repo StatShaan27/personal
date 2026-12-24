@@ -12,6 +12,108 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const projects3 = [
     {
+      "name": "Fields Undergraduate Summer Research Program (FUSRP 2027)",
+      "university": "Fields Institute",
+      "country": "Canada",
+      "location": "Toronto / partner campuses",
+      "reg_end": "2027-01-04T13:00:00-05:00",
+      "deadline_label": "4 Jan 2027, 1 p.m. EST (11:30 p.m. IST); references 11 Jan, 1 p.m. EST",
+      "prog_start": "2027-06-01",
+      "prog_end": "2027-07-31",
+      "program_label": "1 Jun–31 Jul 2027",
+      "reco": "TBA",
+      "details": "International undergraduate mathematics research. Most travel and on-site expenses covered. Relevant projects include statistical inference, missing data and disease modelling. The public page welcomes undergraduates worldwide but does not explicitly address graduation before June. Confirm eligibility for a three-year degree ending in May.",
+      "link": "https://www.fieldsinstitute.ca/activities/26-27/FUSRP"
+    },
+
+    {
+      "name": "Kupcinet-Getz International Summer Program 2027",
+      "university": "Weizmann Institute of Science",
+      "country": "Israel",
+      "location": "Rehovot",
+      "reg_end": "2027-01-20",
+      "prog_start": "2027-06-15",
+      "prog_end": "2027-08-10",
+      "program_label": "15 Jun–10 Aug 2027",
+      "reco": "TBA",
+      "details": "Open worldwide to eligible bachelor’s and master’s students in mathematics, computer science and specified sciences, and recent bachelor’s graduates planning further study. International accommodation is free; stipend US$1,100, with a travel subsidy subject to program terms. Check research-group fit and travel requirements.",
+      "link": "https://info.weizmann.ac.il/en/kupcinet-getz-international-summer-program"
+    },
+
+    {
+      "name": "RC Trust Research Internship 2027",
+      "university": "Research Center Trustworthy Data Science and Security",
+      "country": "Germany",
+      "location": "Bochum / Dortmund / Duisburg-Essen",
+      "reg_end": "2026-12-31",
+      "prog_start": "Flexible",
+      "prog_end": "Flexible",
+      "program_label": "Up to 90 days · dates agreed with host",
+      "reco": 0,
+      "details": "Bachelor’s and master’s students, doctoral researchers and others may apply. Strong statistics, computer science, psychology or security background preferred. Mainly targets master’s and PhD researchers. Applicants enrolled at a host university are excluded. Travel, accommodation and living costs are covered. Submit CV, transcript and motivation letter through the official form.",
+      "link": "https://rc-trust.ai/career/internship-program-1"
+    },
+
+    {
+      "name": "OIST Research Internship (Fall 2027)",
+      "university": "Okinawa Institute of Science and Technology",
+      "country": "Japan",
+      "location": "Okinawa",
+      "reg_end": "2027-04-15T23:59:00+09:00",
+      "deadline_label": "15 Apr 2027, 11:59 p.m. JST (8:29 p.m. IST)",
+      "prog_start": "2027-10-01",
+      "prog_end": "2028-03-31",
+      "program_label": "4–6 months within Oct 2027–Mar 2028",
+      "reco": "1–3",
+      "details": "Open to students in the final two bachelor’s years, master’s students and bachelor’s/master’s graduates. Current or former PhD students are ineligible. Choose relevant OIST units. Minimum 120 days; the fall round cannot start in summer. Application fee ¥5,000, non-refundable. Check timing against further study.",
+      "link": "https://www.oist.jp/admissions/research-internship/apply-research-internship"
+    },
+
+    {
+      "name": "KAUST Visiting Student Research Program (VSRP)",
+      "university": "King Abdullah University of Science and Technology",
+      "country": "Saudi Arabia",
+      "location": "Thuwal",
+      "reg_end": null,
+      "deadline_label": "Year-round",
+      "prog_start": "Flexible",
+      "prog_end": "Flexible",
+      "program_label": "2–6 months · flexible dates",
+      "reco": "TBA",
+      "details": "Third-year or higher bachelor’s and master’s students in STEM; recent graduates may apply within one year of graduation. Minimum GPA 3.5/4 or equivalent, subject to KAUST assessment, plus English proficiency. US$1,000 monthly stipend, housing and return airfare. Apply to a specific faculty project.",
+      "link": "https://admissions.kaust.edu.sa/study/internships"
+    },
+
+    {
+      "name": "Data Science and AI in Health Summer School 2027",
+      "university": "University of Groningen / UMCG",
+      "country": "Netherlands",
+      "location": "Groningen",
+      "reg_end": null,
+      "deadline_label": "No deadline published",
+      "prog_start": "2027-07-12",
+      "prog_end": "2027-07-16",
+      "program_label": "12–16 Jul 2027 onsite · remote hackathon pitch 20 Aug",
+      "reco": "Not listed",
+      "details": "Open to students and professionals from any discipline interested in biomedical sciences, data science and AI. Approximately €375 participation fee excluding accommodation; optional housing estimated €600–1,000. Self-funded and introductory. Selection by committee; preparatory online courses required.",
+      "link": "https://www.rug.nl/research/gradschool-medical-sciences/summer-schools/data-science-and-ai/howtoapply?lang=en"
+    },
+
+    {
+      "name": "European Bioinformatics League (EUBL 2027)",
+      "university": "European Bioinformatics League",
+      "country": "International",
+      "reg_end": "2026-12-17",
+      "deadline_label": "17 Dec 2026 · registration closed",
+      "prog_start": "2026-12-21",
+      "prog_end": "2027-03-31",
+      "program_label": "Online rounds · European teams only for in-person final",
+      "reco": 0,
+      "details": "Competition for two enrolled higher-education students, both over 18. Non-European teams can enter the first two rounds only. The 2027 registration and first round are closed; check the next edition if not already registered.",
+      "link": "https://eubl.org/editions/2027/"
+    },
+
+    {
       name: "Aalto AScI International Summer Research Programme (2027)",
       university: "Aalto University",
       country: "Finland",
@@ -206,6 +308,49 @@ document.addEventListener("DOMContentLoaded", () => {
   // ============================================================
 
   const projects2 = [
+    {
+      "name": "Max Planck Institute for Astronomy Summer Internship 2027",
+      "university": "Max Planck Institute for Astronomy",
+      "country": "Germany",
+      "location": "Heidelberg",
+      "reg_end": "2027-01-14",
+      "deadline_label": "14 Jan 2027 (check official CET cutoff)",
+      "prog_start": "2027-05-01",
+      "prog_end": "2027-09-30",
+      "program_label": "Up to 3 months · May–Sep window",
+      "reco": "TBA",
+      "details": "Conditional after year 2. Non-EU bachelor’s applicants must remain enrolled through the final day and graduate after the internship; at least four semesters completed by the start. May 2027 graduation rules out a summer placement on the current degree. Select astronomy projects matching your preparation. Funded, with travel support and about €1,000 net/month.",
+      "link": "https://www.mpia.de/en/careers/internships/summer"
+    },
+
+    {
+      "name": "EMBL Undergraduate Research Internship (direct outreach)",
+      "university": "European Molecular Biology Laboratory",
+      "country": "Europe",
+      "reg_end": null,
+      "deadline_label": "Rolling · depends on host group",
+      "prog_start": "Flexible",
+      "prog_end": "Flexible",
+      "program_label": "By agreement with group leader",
+      "reco": "TBA",
+      "details": "Undergraduate placements in biology, mathematics, informatics and related disciplines. Contact group leaders with CV, research interests, intended duration and a faculty contact. Funding and availability depend on the group; confirm before committing. A current undergraduate placement would need to fit enrollment dates.",
+      "link": "https://www.embl.org/about/info/undergraduates/how-to-apply/"
+    },
+
+    {
+      "name": "Caltech Summer Undergraduate Research Fellowship (SURF)",
+      "university": "California Institute of Technology",
+      "country": "United States",
+      "location": "Pasadena",
+      "reg_end": "2027-02-22",
+      "prog_start": "2027-06-01",
+      "prog_end": "2027-08-31",
+      "program_label": "10 weeks in summer · confirm dates with mentor",
+      "reco": "TBA",
+      "details": "International visiting students may apply for Caltech campus projects, but must be continuing undergraduates eligible for fall registration. A three-year degree finishing in May does not meet this requirement. JPL placements require US citizenship or permanent residency. Obtain a Caltech mentor’s support before applying.",
+      "link": "https://sfp.caltech.edu/undergraduate-research/programs/surf/application_information"
+    },
+
     {
       name: "Vienna BioCenter Summer School (Open Program 2027)",
       university: "Vienna BioCenter",
